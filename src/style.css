@@ -1,0 +1,12 @@
+body {
+    margin: 0;
+}
+
+#root > * {
+    background-color: lavender;
+}
+
+main {
+    padding: 15px;
+    min-height: 96.7vh;
+}
